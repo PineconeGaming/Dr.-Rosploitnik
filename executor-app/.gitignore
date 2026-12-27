@@ -1,0 +1,6 @@
+bin/
+obj/
+.idea/
+dist/win-x64/
+exportToHTML/
+*.user
