@@ -10,7 +10,7 @@ Windows x64 desktop build of the Dr Rosploitnik Lua executor.
 
 ## Usage
 
-1. Download this folder (or clone the repository).
+1. Download this folder.
 2. Keep `DrRosploitnik.exe`, `xeno/`, and `scripts/` together.
 3. Run `DrRosploitnik.exe`. Windows SmartScreen may warn because the exe is unsigned — choose **More info → Run anyway** if you trust the build.
 4. Click **Inject** to attach via Xeno, or **Execute** to run scripts in the local Lua 5.4 VM.
